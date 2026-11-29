@@ -16,7 +16,7 @@ export default function ContabilidadPage() {
     setLoading(true)
     axios.get('/api/pedidos', { params: { estado: 'voucher_cargado' } })
       .then(res => {
-        // Incluir también en_revision
+        // Incluir también en_revision.
         return axios.get('/api/pedidos', { params: { estado: 'en_revision' } })
           .then(res2 => setPedidos([...res.data, ...res2.data]))
       })
@@ -27,7 +27,7 @@ export default function ContabilidadPage() {
     cargar()
   }, [])
 
-  // Escuchar nuevos vouchers en tiempo real
+  // Escuchar nuevos vouchers en tiempo real.-.
   useEffect(() => {
     if (!socket) return
     socket.on('voucher_cargado', () => cargar())
