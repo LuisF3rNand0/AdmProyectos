@@ -24,7 +24,7 @@ export default function AlmacenPage() {
 
   useEffect(() => { cargar() }, [])
 
-  // Tiempo real: nuevos pedidos confirmados
+  // Tiempo real: nuevos pedidos confirmados.
   useEffect(() => {
     if (!socket) return
     socket.on('pedido_confirmado', () => {
