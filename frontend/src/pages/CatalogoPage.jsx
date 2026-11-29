@@ -63,7 +63,7 @@ export default function CatalogoPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {productosFiltrados.map(producto => (
             <div key={producto.id} className="card hover:shadow-md transition-shadow">
-              {/* Imagen placeholder */}
+              {/* -Imagen placeholder- */}
               <div className="bg-gray-100 rounded-lg h-32 flex items-center justify-center mb-3">
                 <FiPackage size={40} className="text-gray-400" />
               </div>
